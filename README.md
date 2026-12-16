@@ -60,9 +60,10 @@ Every project runs in the browser, so click ▶ to try it.
 | **[CyberDaily](https://github.com/Dalyasg/cyberdaily)** | Swipe one security habit a day, plus a daily challenge and streak | [▶](https://dalyasg.github.io/cyberdaily/) |
 | **[Rafiqa](https://github.com/Dalyasg/rafiqa-quran)** | Quran memorisation companion: daily plan, 604-page map, exam mode | [▶](https://dalyasg.github.io/rafiqa-quran/) |
 
-### 🎮 Learning games
+### 🎮 Learning games & exam prep
 | Project | What it does | Try |
 |---|---|---|
+| **[StepUp](https://github.com/Dalyasg/stepup-simulator)** | STEP-style English test simulator: 4 weighted sections, timer, listening by text-to-speech, scaled score | [▶](https://dalyasg.github.io/stepup-simulator/) |
 | **[PyRobo](https://github.com/Dalyasg/pyrobo-kids)** | Kids learn Python by guiding a robot with real code and loops | [▶](https://dalyasg.github.io/pyrobo-kids/) |
 | **[ByteMatch](https://github.com/Dalyasg/bytematch)** | IT-terms memory game with networking, security and AI decks | [▶](https://dalyasg.github.io/bytematch/) |
 
