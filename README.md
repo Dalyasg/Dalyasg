@@ -22,7 +22,7 @@
 - 🤖 Delivers a weekly practical **AI skills** program
 
 ### 🛠️ Toolbox
-`Moodle LMS` · `Power BI` · `Python` · `pandas` · `scikit-learn` · `JavaScript` · `HTML/CSS` · `PWA` · `Generative AI` · `Business Analysis` · `Risk Management` · `NCA ECC`
+`Moodle LMS` · `Power BI` · `Python` · `pandas` · `scikit-learn` · `JavaScript` · `HTML/CSS` · `PHP` · `SQL / SQLite` · `PWA` · `Generative AI` · `Business Analysis` · `Risk Management` · `NCA ECC`
 
 ---
 
@@ -32,8 +32,8 @@ Every project runs in the browser, so click ▶ to try it.
 ### 🤖 AI & Data Science
 | Project | What it does | Try |
 |---|---|---|
-| **[PhishNet AI](https://github.com/Dalyasg/phishnet-ai)** | Naive Bayes ML model trained in the browser to detect phishing in Arabic & English, with explainable word weights | [▶](https://dalyasg.github.io/phishnet-ai/) |
-| **[PassPredict](https://github.com/Dalyasg/passpredict)** | Logistic regression with live gradient descent that predicts a trainee's chance of passing | [▶](https://dalyasg.github.io/passpredict/) |
+| **[PhishNet AI](https://github.com/Dalyasg/phishnet-ai)** | Naive Bayes ML model trained in the browser to detect phishing in Arabic & English, with explainable word weights · 🐍 Python version included | [▶](https://dalyasg.github.io/phishnet-ai/) |
+| **[PassPredict](https://github.com/Dalyasg/passpredict)** | Logistic regression with live gradient descent that predicts a trainee's chance of passing · 🐍 Python version included | [▶](https://dalyasg.github.io/passpredict/) |
 | **[InsightLab](https://github.com/Dalyasg/insight-lab-training-analytics)** | Python notebook: cleaning → EDA → scikit-learn models → early-warning list | [📓](https://github.com/Dalyasg/insight-lab-training-analytics/blob/main/InsightLab_Training_Analytics.ipynb) |
 | **[PromptCraft Studio](https://github.com/Dalyasg/promptcraft-studio)** | Builds structured AI prompts with a template library and a quality score | [▶](https://dalyasg.github.io/promptcraft-studio/) |
 | **[KPI Lens](https://github.com/Dalyasg/kpi-lens)** | Drop a CSV and get KPIs, canvas charts and auto-written insights | [▶](https://dalyasg.github.io/kpi-lens/) |
@@ -52,6 +52,7 @@ Every project runs in the browser, so click ▶ to try it.
 | **[QuizForge](https://github.com/Dalyasg/quizforge-moodle)** | Plain-text questions → live preview → Moodle GIFT export | [▶](https://dalyasg.github.io/quizforge-moodle/) |
 | **[TimeWeaver](https://github.com/Dalyasg/timeweaver)** | Conflict-free weekly training timetable generator | [▶](https://dalyasg.github.io/timeweaver/) |
 | **[DigiCompass](https://github.com/Dalyasg/digicompass)** | Digital-maturity assessment with a radar chart and roadmap | [▶](https://dalyasg.github.io/digicompass/) |
+| **[FeedbackHub](https://github.com/Dalyasg/feedbackhub-php)** | PHP + SQLite trainee-satisfaction survey with a supervisor dashboard, CSV export, CSRF protection and prepared statements | [💻](https://github.com/Dalyasg/feedbackhub-php) |
 
 ### 📱 Mobile apps (PWA)
 | Project | What it does | Try |
@@ -63,7 +64,7 @@ Every project runs in the browser, so click ▶ to try it.
 ### 🎮 Learning games & exam prep
 | Project | What it does | Try |
 |---|---|---|
-| **[StepUp](https://github.com/Dalyasg/stepup-simulator)** | STEP-style English test simulator: 4 weighted sections, timer, listening by text-to-speech, scaled score | [▶](https://dalyasg.github.io/stepup-simulator/) |
+| **[StepUp](https://github.com/Dalyasg/stepup-simulator)** | STEP-style English test simulator: a brand-new test every attempt (27,000+ original items), full 100-question mode, listening by text-to-speech | [▶](https://dalyasg.github.io/stepup-simulator/) |
 | **[PyRobo](https://github.com/Dalyasg/pyrobo-kids)** | Kids learn Python by guiding a robot with real code and loops | [▶](https://dalyasg.github.io/pyrobo-kids/) |
 | **[ByteMatch](https://github.com/Dalyasg/bytematch)** | IT-terms memory game with networking, security and AI decks | [▶](https://dalyasg.github.io/bytematch/) |
 
